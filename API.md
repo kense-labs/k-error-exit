@@ -3,8 +3,13 @@
 建议导入名为 `error_exit`。以下为讨论用伪签名，未承诺 K ABI。
 
 ```text
-map_exit(input, options) -> Result
-exit_diagnostic(error) -> Diagnostic
+map_exit(frames, at, rules, out) -> i64
+map_exit_default(frames, at, rules, fallback, out) -> i64
+exit_diagnostic(rc) -> const u8[:]
+is_user_exit_status(status) -> bool
+signal_exit_status(sig) -> i64
+exit_signal(status) -> i64
+sysexit_name(status) -> const u8[:]
 ```
 
 | 契约 | 含义 |

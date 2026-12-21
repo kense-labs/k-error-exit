@@ -2,6 +2,11 @@
 
 All notable changes to `k-error-exit` follow [SemVer 2.0.0](https://semver.org/) and the K ecosystem versioning policy.
 
+## [0.3.0] - 2026-12-21
+
+### Added
+- `map_exit_default`, `is_user_exit_status`, `signal_exit_status`, `exit_signal`, and `sysexit_name` helpers for POSIX/sysexits exit status conventions.
+
 ## [0.2.2] - 2026-12-21
 
 ### Performance & Verification
