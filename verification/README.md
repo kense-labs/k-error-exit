@@ -1,19 +1,19 @@
 # 有限域契约验证
 
-- 实现提交 `68f182a2259c73811374ebe462ecd9817de5ac3f`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
+- 实现提交 `a81da7eb1f10b9899225d09014cefd95594cf44d`，工具 `k v0.8.5 (runtime 05df1a2ae2ee)`
 - [端到端程序](../tests/e2e.k) 通过。验证范围为沿链按根因码匹配调用方退出码表，未知原因回退 1，保留根因索引和匹配标记。仅分配 1–125，拒绝重复映射和保留值。库只作映射，不终止进程或解释信号。
-- [独立判据及枚举](model.k) 生成 168 个观察值，期望为真的有 36 个，为假的有 132 个。
+- [独立判据及枚举](model.k) 生成 175 个观察值，期望为真的有 41 个，为假的有 134 个。
 - 输入边界为1–4 层链、3 个根因码、7 个状态边界和重复选项，以预列映射表核对状态、未知回退和失败保留。端到端另启动纯 K 子程序读取真实退出状态，检查位置缺失和重放。
-- 契约文件 SHA-256 为 `f96b6dd6facacad9bfd2da76fa6a4786af0ee43135d037274524db52439a34bd`。
+- 契约文件 SHA-256 为 `160ef5ce5f7edcc5ae1b13b40e1706010be4c26e9cfac8c96cbbeefd14a13dd5`。
 
 ## 结果
 
 ```text
-states: 335 generated, 168 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=167 Evaluate=167
+states: 349 generated, 175 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=174 Evaluate=174
 VERDICT: PASS
-states: 337 generated, 169 distinct, 0 left on queue, depth 2
-actions (times enabled): Done=168 Evaluate=168
+states: 351 generated, 176 distinct, 0 left on queue, depth 2
+actions (times enabled): Done=175 Evaluate=175
 VERDICT: PASS
 ```
 
